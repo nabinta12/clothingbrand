@@ -1,0 +1,7 @@
+images/hero-banner.jpg — home hero background
+images/about-banner.jpg — about page hero background
+images/contact-banner.jpg — contact page hero background
+images/collection-men.jpg — men collection card
+images/collection-women.jpg — women collection card
+images/collection-accessory.jpg — accessories collection card
+images/team-photo-1.jpg / images/team-photo-2.jpg / images/team-photo-3.jpg — team cards

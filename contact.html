@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UrbanWear - Contact</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://kit.fontawesome.com/a2d9f0b4c6.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <a href="#top" class="scroll-to-top" aria-label="Scroll to top"><i class="fas fa-chevron-up"></i></a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">UrbanWear</a>
+      <button class="menu-toggle" aria-label="Open navigation"><i class="fas fa-bars"></i></button>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link" data-page="home"><i class="fas fa-home"></i> Home</a>
+        <a href="about.html" class="nav-link" data-page="about"><i class="fas fa-info-circle"></i> About</a>
+        <a href="contact.html" class="nav-link" data-page="contact"><i class="fas fa-envelope"></i> Contact</a>
+        <button class="theme-toggle" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-hero page-contact">
+      <div class="container contact-hero-content">
+        <span class="eyebrow">Say hello</span>
+        <h1>Get in touch with UrbanWear</h1>
+        <p>Questions about our collections, collaborations, or styling advice? Send us a message and we’ll respond quickly.</p>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <div class="container contact-grid">
+        <div class="contact-card form-card">
+          <h2>Contact Form</h2>
+          <form id="contactForm" novalidate>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+            <small class="error-message" id="nameError"></small>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            <small class="error-message" id="emailError"></small>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your inquiry" required></textarea>
+            <small class="error-message" id="messageError"></small>
+
+            <button type="submit" class="btn btn-primary">Submit Message</button>
+            <p class="form-feedback" id="formFeedback"></p>
+          </form>
+        </div>
+
+        <aside class="contact-card info-card">
+          <h2>Reach Out</h2>
+          <p>We’re here to answer your questions about orders, style, or partnerships. Follow us on social media for the latest updates.</p>
+          <div class="contact-details">
+            <p><i class="fas fa-map-marker-alt"></i> 260 Urban Avenue, Suite 5</p>
+            <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+            <p><i class="fas fa-envelope"></i> hello@urbanwear.com</p>
+          </div>
+          <div class="social-links contact-social">
+            <a href="https://www.instagram.com/nabinta.a/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/nabinta.khadka.2025" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>UrbanWear</h3>
+        <p>Contemporary fashion designed for city life and everyday confidence.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <nav class="footer-nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <div class="social-links">
+          <a href="https://www.instagram.com/nabinta.a/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/nabinta.khadka.2025" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+    </div>
+    <p class="footer-note">© 2026 UrbanWear. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
